@@ -1,5 +1,6 @@
-@import url(./global.css);
+@import url("./global.css");
 
+/* ------------- HEADER ------------- */
 header{
     display: flex;
     justify-content: space-around;
@@ -18,32 +19,31 @@ header{
     color: var(--color-white);
     text-decoration: none;
     text-transform: uppercase;
-    font-size: 20px;
-    padding: 10px;
     font-family: var(--font-title);
+    font-size: 20px;
 }
 
 .btnLogin{
     color: var(--color-white);
     background-color: var(--color-purple500);
     font-family: var(--font-title);
+    padding: 5px 30px;
     text-decoration: none;
-    padding: 5px 30px;  
     border-radius: 5px;
     font-size: 20px;
 }
 
-main{
+main{    
     display: flex;
     flex-direction: column;
-    height: 80vh;
-    background-image: url(../assets/images/illustrationMain.svg);
-    background-repeat: no-repeat;
-    background-size: cover;
     gap: 15px;
     justify-content: flex-end;
     padding-bottom: 100px;
-    padding-left: 100px;
+    padding-left: 110px;
+    height: 80vh;
+    background-image: url("../assets/images/illustrationMain.svg");
+    background-repeat: no-repeat;
+    background-size: cover;    
 }
 
 h1{
@@ -55,27 +55,153 @@ h1{
     line-height: 68px;
 }
 
-main p{ 
+main p{    
     color: var(--color-white);
     font-family: var(--font-body);
     font-size: 18px;
     width: 447px;
 }
 
-.btnPrimary, .btnSecundary{
+.btnPrimary, .btnSecondary{
     color: var(--color-white);
     text-decoration: none;
+    font-family: var(--font-title);
     font-size: 17px;
     text-transform: uppercase;
-    font-family: var(--font-title);
     padding: 5px 30px;
     border-radius: 5px;
 }
 
 .btnPrimary{
-    background-color: var(--color-purple500);
+    background-color: var(--color-purple500);    
 }
 
-.btnSecundary{
+.btnSecondary{
     border: 1px solid var(--color-white);
 }
+
+/* ------------- SECTION SHOWING MOVIES ------------- */
+.section-showing{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 0;
+    background-color: var(--color-dark);
+}
+
+.showing-content, .showing-container-movies{
+    width: 1072px;
+}
+
+.showing-content span{
+    color: var(--color-purple300);
+    font-family: var(--font-title);
+    font-size: 18px;
+}
+
+.showing-content h2{
+    color: var(--color-white);
+    font-family: var(--font-title);
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 25px;
+}
+
+.showing-container-movies{
+    display: flex;
+    gap: 18px;
+}
+
+.card-movies h3{
+    color: var(--color-white);
+    font-family: var(--font-title);
+    font-weight: 400;
+    font-size: 18px;   
+    line-height: 12px;
+}
+
+.movies-details{
+    display: flex;
+    justify-content: space-between;
+}
+
+.movies-details > span{
+    color: var(--color-purple300);
+    font-family: var(--font-title);
+    font-size: 12px;
+}
+
+.movie-avaliation{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.movie-avaliation span{
+    color: var(--color-yellow);
+    font-size: 12px;
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.section-differentials{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-black);
+    gap: 40px;
+    padding: 80px 0;
+}
+
+.differentials-content span{
+    color: var(--color-purple300);
+    font-family: var(--font-title);
+    font-size: 18px;
+}
+
+.differentials-content h2{
+    color: var(--color-white);
+    font-size: 35px;
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.differentials-content h2 span{
+    color: var(--color-purple300);
+    font-size: 35px;
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.differentials-container-cards{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.differentials-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-dark);
+    gap: 15px;
+    text-align: center;
+    padding: 30px 15px;
+    border-radius: 5px;
+}
+
+.differentials-card h3{
+    color: var(--color-purple300);
+    font-size: 25px;
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.differentials-card p{
+    color: var(--color-white);
+    font-family: var(--font-body);
+    font-size: 16px;
+    width: 234px;
+}
+
